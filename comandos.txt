@@ -1,0 +1,15 @@
+.\venv\scripts\activate
+
+
+carpeta chat_project
+
+terminal backend
+python manage.py runserver
+
+terminal frontend
+streamlit run streamlit_app.py
+
+
+
+django admin
+http://127.0.0.1:8000/admin

@@ -1,0 +1,13 @@
+# Ignorar entorno virtual
+venv/
+.env
+
+# Ignorar archivos temporales
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar configuraciones locales
+*.sqlite3
+.DS_Store
