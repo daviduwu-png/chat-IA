@@ -3,7 +3,7 @@ from api.models import Sesion, Mensaje
 from django.contrib.auth.models import User
 from django.db import transaction
 
-class StorageService:
+class ChatStorageService:
     """
     Encapsula toda la persistencia (Servicio de Entidad).
     Utiliza el ORM de Django para interactuar con la base de datos.

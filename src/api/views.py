@@ -15,12 +15,12 @@ from rest_framework.authentication import TokenAuthentication
 
 # servicios agnósticos
 from services.ai_service import AIService
-from services.storage_service import StorageService
-from services.chat_manager import ChatManager
+from services.ChatStorageService import ChatStorageService
+from services.ChatManagerService import ChatManager
 
 # --- Inyección de Dependencias ---
 ai_service_instance = AIService()
-storage_service_instance = StorageService()
+storage_service_instance = ChatStorageService()
 chat_manager_instance = ChatManager(
     ai_service=ai_service_instance,
     storage_service=storage_service_instance

@@ -1,9 +1,9 @@
 from dtos.message_dto import MessageDTO, ResponseDTO
 from services.ai_service import AIService
-from services.storage_service import StorageService
+from services.ChatStorageService import ChatStorageService
 
 class ChatManager:
-    def __init__(self, ai_service: AIService, storage_service: StorageService):
+    def __init__(self, ai_service: AIService, storage_service: ChatStorageService):
         self._ai_service = ai_service
         self._storage_service = storage_service
 
